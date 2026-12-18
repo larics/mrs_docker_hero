@@ -1,0 +1,12 @@
+# Leader path for the Crazyflie: square around the 4 x 4 m arena.
+velocity: 0.1          # m/s  (keep <= 0.1 so the herovers can follow)
+height: 0.2           # m, fixed for the whole flight
+takeoff_duration: 2.0  # s
+land_duration: 3.0     # s
+yaw: 0.0               # deg
+points:                # [x, y] in the world frame [m]
+  - [-1.5, -1.5]
+  - [ 1.5, -1.5]
+  - [ 1.5,  1.5]
+  - [-1.5,  1.5]
+  - [-1.5, -1.5]

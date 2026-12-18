@@ -29,6 +29,7 @@ ament_python_install_package(${PROJECT_NAME})
 # Install Python executables
 install(PROGRAMS
   scripts/crazyflie_server_reconnect_new.py
+  scripts/waypoint_leader.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
