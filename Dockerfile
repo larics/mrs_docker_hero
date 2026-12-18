@@ -224,8 +224,10 @@ RUN  apt-get update && apt-get install -y\
 
 RUN pip install --upgrade pip
 
+# Pinned: newer cfclient needs Python >= 3.11; Ubuntu 22.04 (Humble) has 3.10
 RUN cd $HOME && git clone https://github.com/bitcraze/crazyflie-clients-python \
     && cd crazyflie-clients-python \
+    && git checkout 14d3b66 \
     && pip install --ignore-installed  -e .
 
 RUN cd $HOME && git clone --recursive https://github.com/bitcraze/crazyflie-firmware.git \
